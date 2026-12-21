@@ -35,12 +35,33 @@ body {
     border-radius: 50%;       /* круглое фото */
 }
 
+/* имя и группа: сначала не видно */
+#fio {
+    opacity: 0;               /* 0 - прозрачный, 1 - видно */
+    transition: 0.3s;         /* появляется плавно */
+}
+/* навели мышку на фото - следующий элемент fio становится видно */
+#foto:hover + #fio, #foto:focus + #fio { opacity: 1; }
+
 /* середина */
 #c {
     flex: 1;                  /* занимает всё свободное место */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;  /* по центру по высоте */
+    align-items: center;      /* по центру по ширине */
     padding: 20px 30px;
+    text-align: center;
 }
-h1 { font-size: 50px; margin: 10px 0; }
+#c h1, #c p {
+    width: 440px;
+    max-width: 90%;           /* чтобы влезло на телефоне */
+    margin: 0;
+    padding: 8px 0;
+    background-color: rgba(0, 0, 0, 0.65); /* тёмная подложка, чтобы текст читался */
+}
+h1 { font-size: 50px; }
+#c p { font-size: 26px; }
 
 /* кнопки внизу */
 #x {
