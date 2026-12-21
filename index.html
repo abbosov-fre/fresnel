@@ -1,113 +1,65 @@
 <!DOCTYPE html>
-<!-- DOCTYPE сообщает браузеру, что это страница HTML5 -->
-<html lang="ru">
-<!-- html: корневой тег, внутри него вся страница. lang="ru" — язык текста -->
-
-<head>
-    <!-- head: служебная часть, на самой странице её не видно -->
-    <meta charset="UTF-8">
-    <!-- meta charset: кодировка, чтобы русские буквы читались правильно -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- meta viewport: ширина страницы равна ширине экрана телефона -->
-    <title>Оптика. Огюстен Френель</title>
-    <!-- title: название вкладки браузера -->
-    <link rel="icon" href="images/logo.png">
-    <link rel="stylesheet" href="style.css">
-    <!-- link: подключает файл стилей. href — путь к файлу -->
+<html lang="ru"> <!-- html - вся страница, lang - язык -->
+<head> <!-- head - настройки страницы, их не видно -->
+    <meta charset="UTF-8"> <!-- кодировка, чтобы был русский текст -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- размер под телефон -->
+    <title>Оптика. Френель</title> <!-- название вкладки -->
+    <link rel="stylesheet" href="style.css"> <!-- подключаем стили -->
 </head>
+<body> <!-- body - всё, что видно на странице -->
 
-<body>
-<!-- body: всё, что видит посетитель -->
+    <!-- первый экран: шапка z, середина c, кнопки x -->
+    <div id="ekran"> <!-- div - блок, id - его имя -->
 
-<!-- ===== ГЛАВНЫЙ ЭКРАН ===== -->
-<!-- div: контейнер-блок. id — уникальное имя, по нему блок находит CSS -->
-<div id="glav">
+        <div id="z">
+            <img id="logo" src="images/optika.png" alt="Оптика"> <!-- img - картинка, src - путь к файлу -->
+            <img id="foto" src="images/foto.jpg" alt="Аббосов Завкиддин">
+            <p>Аббосов Завкиддин, Ф-231</p> <!-- p - абзац -->
+        </div>
 
-    <!-- header: шапка с логотипом, названием курса и автором -->
-    <header id="shapka">
-        <!-- img: картинка. src — путь к файлу, alt — текст, если картинка не загрузилась -->
-        <img src="images/logo.png" alt="Логотип: ступенчатая линза Френеля">
-        <span id="kurs">НИТ в образовании</span>
-        <span id="avtor">Аббосов Завкиддин, группа Ф-231<br>Преподаватель: Журавлева Л. В.</span>
-        <!-- span: часть строки. br: перенос на новую строку -->
-    </header>
+        <div id="c">
+            <h1>Огюстен Френель</h1> <!-- h1 - главный заголовок -->
+            <p>НИТ в образовании, итоговый проект</p>
+        </div>
 
-    <!-- h1 на странице один, это самый важный заголовок -->
-    <div id="tema">
-        <h1>Огюстен Френель</h1>
-        <!-- p: абзац текста -->
-        <p>Инженер, который доказал, что свет — это волна</p>
-    </div>
-
-    <!-- nav: блок ссылок. Каждая кнопка ведёт к работе в своей программе -->
-    <nav id="knopki">
-        <!-- a: ссылка. href — адрес, target="_blank" — открыть в новой вкладке -->
-        <!-- class: имя для группы одинаковых элементов, стиль у них общий -->
-        <a class="knopka" href="https://www.mindomo.com/mindmap/6600f42bf1164d1cb14a90e8458ef7f6" target="_blank"><img src="images/mindomo.png" alt="">Mindomo</a>
-        <a class="knopka" href="https://b24-8b3p8y.bitrix24.ru/" target="_blank"><img src="images/bitrix24.png" alt="">Битрикс24</a>
-        <a class="knopka" href="files/fresnel_biprizma.pptx" download><img src="images/powerpoint.png" alt="">PowerPoint</a>
-        <!-- download: файл скачивается, а не открывается -->
-        <a class="knopka" href="#vizitka"><img src="images/gimp.png" alt="">GIMP</a>
-        <!-- href="#...": переход к блоку с таким id на этой же странице -->
-        <a class="knopka" href="https://www.figma.com/design/m8ujkHdkhwlBlZf9wLEFK5" target="_blank"><img src="images/figma.png" alt="">Figma</a>
-        <a class="knopka" href="#raboty"><img src="images/tilda.png" alt="">Tilda</a><!-- ССЫЛКА-TILDA -->
-    </nav>
-</div>
-
-<!-- ===== БИОГРАФИЯ ===== -->
-<!-- section: смысловой раздел страницы -->
-<section id="biografiya">
-    <!-- h2: заголовок раздела -->
-    <h2>Биография</h2>
-    <div class="ryad">
-        <img class="portret" src="images/portret.jpg" alt="Гравюра: портрет Огюстена Френеля">
-        <div class="tekst">
-            <p>Огюстен Жан Френель родился 10 мая 1788 года в Брольи, в Нормандии. Он окончил Политехническую школу и Школу мостов и дорог и работал инженером-дорожником.</p>
-            <p>Оптикой Френель всерьёз занялся в 1815 году. Умер он 14 июля 1827 года, в 39 лет.</p>
-            <!-- ul: список без номеров, li: один его пункт, b: жирный текст -->
-            <ul>
-                <li><b>1816</b> Интерференция света от двух зеркал</li>
-                <li><b>1819</b> Премия Парижской академии наук за мемуар о дифракции</li>
-                <li><b>1821</b> Световые волны поперечны, и это объясняет поляризацию</li>
-                <li><b>1823</b> Линза Френеля на маяке Кордуан, избрание в Академию наук</li>
-            </ul>
+        <!-- a - ссылка, href - куда ведёт, target="_blank" - в новой вкладке -->
+        <div id="x">
+            <a href="https://www.mindomo.com/mindmap/6600f42bf1164d1cb14a90e8458ef7f6" target="_blank"><img src="images/mindomo.png" alt="Mindomo"></a>
+            <a href="https://b24-8b3p8y.bitrix24.ru/" target="_blank"><img src="images/bitrix24.png" alt="Битрикс24"></a>
+            <a href="files/fresnel_biprizma.pptx"><img src="images/powerpoint.png" alt="PowerPoint"></a>
+            <a href="#vizitka"><img src="images/gimp.png" alt="GIMP"></a>
+            <a href="https://www.figma.com/design/m8ujkHdkhwlBlZf9wLEFK5" target="_blank"><img src="images/figma.png" alt="Figma"></a>
+            <a href="#biografiya"><img src="images/tilda.png" alt="Tilda"></a>
         </div>
     </div>
-</section>
 
-<!-- ===== ОПЫТ ===== -->
-<section id="opyt">
-    <h2>Опыт с бипризмой</h2>
-    <p>Бипризма — две призмы с очень малым углом φ, сложенные основаниями. Она делит пучок от одного источника S на два. Кажется, что они идут от мнимых источников S₁ и S₂. Эти источники когерентны, поэтому на экране видны полосы.</p>
-    <!-- video: проигрыватель. controls — кнопки управления, poster — картинка до запуска -->
-    <video src="files/biprizma.mp4" controls poster="images/shema.jpg"></video>
-    <div class="ryad">
-        <div class="kart"><b>Δx = λ(a + b) / d</b><p>Шаг полос. λ — длина волны, a — от источника до бипризмы, b — от бипризмы до экрана.</p></div>
-        <div class="kart"><b>d = 2a(n − 1)φ</b><p>Расстояние между S₁ и S₂. n — показатель преломления, φ — угол в радианах.</p></div>
-        <div class="kart"><b>Δx ≈ 0,75 мм</b><p>Пример: λ = 650 нм, a = 0,25 м, b = 1 м, n = 1,5, φ = 15′. Тогда d ≈ 1,1 мм.</p></div>
+    <!-- дальше идут разделы, class="razdel" - одинаковый стиль для всех -->
+    <div class="razdel" id="biografiya">
+        <h2>Биография</h2>
+        <img src="images/portret.jpg" alt="Портрет Френеля" width="220">
+        <p>Огюстен Жан Френель (1788–1827) — французский физик и инженер. Он строил дороги, а с 1815 года занимался оптикой.</p>
+        <ul> <!-- ul - список, li - пункт списка -->
+            <li>1816 год: опыт с двумя зеркалами</li>
+            <li>1819 год: премия за работу о дифракции</li>
+            <li>1821 год: световые волны поперечные</li>
+            <li>1823 год: линза Френеля для маяка</li>
+        </ul>
     </div>
-</section>
 
-<!-- ===== РАБОТЫ ===== -->
-<section id="raboty">
-    <h2>Мои работы</h2>
-    <ul>
-        <li><a href="https://www.mindomo.com/mindmap/6600f42bf1164d1cb14a90e8458ef7f6" target="_blank">Карта итогового проекта в Mindomo</a></li>
-        <li><a href="https://www.mindomo.com/mindmap/b977bba2cd62487fb5f4b53549474128" target="_blank">Понятийная карта в Mindomo</a></li>
-        <li><a href="files/fresnel_biprizma.pptx" download>Презентация с анимацией и триггерами</a></li>
-        <!-- ССЫЛКА-RUTUBE -->
-        <li><a href="https://www.figma.com/design/m8ujkHdkhwlBlZf9wLEFK5" target="_blank">Макет и прототип в Figma</a></li>
-    </ul>
-</section>
+    <div class="razdel">
+        <h2>Опыт с бипризмой</h2>
+        <p>Бипризма делит свет от одного источника на два пучка. Пучки накладываются, и на экране видны полосы.</p>
+        <!-- video - видео, controls - кнопки, poster - картинка до запуска -->
+        <video src="files/biprizma.mp4" controls poster="images/shema.jpg"></video>
+        <p>Ширина полосы: Δx = λ(a + b) / d</p>
+        <p>Расстояние между мнимыми источниками: d = 2a(n − 1)φ</p>
+    </div>
 
-<!-- ===== ВИЗИТКА ===== -->
-<section id="vizitka">
-    <h2>Визитка</h2>
-    <img class="vizitka" src="images/vizitka.jpg" alt="Визитка: Аббосов Завкиддин, студент-физик, группа Ф-231">
-</section>
-
-<!-- footer: подвал страницы -->
-<footer>2026. Свёрстано на HTML и CSS (Flexbox). <a href="#glav">Наверх</a></footer>
+    <div class="razdel" id="vizitka">
+        <h2>Визитка</h2>
+        <img src="images/vizitka.jpg" alt="Визитка" width="700">
+        <p><a href="https://www.mindomo.com/mindmap/b977bba2cd62487fb5f4b53549474128" target="_blank">Понятийная карта в Mindomo</a></p>
+    </div>
 
 </body>
 </html>
