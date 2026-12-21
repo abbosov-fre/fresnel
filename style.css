@@ -37,6 +37,8 @@ body {
 
 /* имя и группа: сначала не видно */
 #fio {
+    width: 100%;              /* на всю строку, поэтому встаёт под логотип */
+    margin: 8px 0 0;
     opacity: 0;               /* 0 - прозрачный, 1 - видно */
     transition: 0.3s;         /* появляется плавно */
 }
@@ -54,7 +56,7 @@ body {
     text-align: center;
 }
 #c h1, #c p {
-    width: 440px;
+    width: 500px;
     max-width: 90%;           /* чтобы влезло на телефоне */
     margin: 0;
     padding: 8px 0;
