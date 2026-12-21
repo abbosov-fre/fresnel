@@ -75,9 +75,3 @@ h1 { font-size: 50px; }
 }
 #x img { width: 70px; height: 70px; }
 #x a:hover { opacity: 0.6; }  /* при наведении кнопка бледнее */
-
-/* разделы */
-.razdel { padding: 30px; border-top: 1px solid gray; }
-.razdel img { max-width: 100%; }
-video { width: 100%; max-width: 800px; }
-a { color: skyblue; }
